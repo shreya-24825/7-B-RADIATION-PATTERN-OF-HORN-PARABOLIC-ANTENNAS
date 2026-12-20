@@ -42,6 +42,8 @@ above equation it is not necessary to know the absolute value of pt and pr. Only
 4.	obtain full scale deflection in VSWR meter with variable attenuator.
 5.	replace the transmitting horn by detector mount and change the appropriate range dB positon to get the deflection.on scale(do not touch the gain control knob).note and record the range dB position and deflection of VSWR meter.
 6.	calculate the difference in dB between the power measured in step 4 and 5.
+7.  convert g into dB in above exampleG dB =10LOG318=15.02DB
+8.	the same setup can be used for other frequency of operation.
 
 **EXAMPLE**
 
@@ -51,8 +53,7 @@ Convert the dB in to power ratio.as for above example is will come 316 which wil
 G= 4ΠS/	√ Λ 0 *	√Pr / Pt
 In our above example suppose operating frequency is 9GHZ λ0=3.33CM.where c is velocityof light and is 3*1010CM/sec and distance between antennas is 150CM(suppose).
 
-7.	convert g into dB in above exampleG dB =10LOG318=15.02DB
-8.	the same setup can be used for other frequency of operation.
+
 
 **BLOCK DIAGRAM:**
 
@@ -60,29 +61,43 @@ In our above example suppose operating frequency is 9GHZ λ0=3.33CM.where c is v
 
 **TABULATION:** 
 
+<img width="388" height="666" alt="image" src="https://github.com/user-attachments/assets/1a7bc6dc-4550-470d-9dea-51983d2f4f7b" />
+
+
 **HORN ANTENNA** 
 
-Beam voltage	:
+Beam voltage	: 8.0 V
 
-Beam current	 :
+Beam current	 : 24.5 mA
+
+Operating frequency	9.00 GHz
+
+3 dB beamwidth (measured)	22°
+
+Gain (calculated)	15.0 dBi
 
 **PARABOLICANTENNA**
 
-Beam voltage	:
+Beam voltage	: 8.0 V
 
-Beam current	 :
+Beam current	 : 24.5 mA
 
-Repeller voltage :
+Repeller voltage (if applicable) V1	N/A
 
-	V1 : 
+Operating frequency	9.00 GHz
+
+3 dB beamwidth (measured)	8°
+
+Gain (calculated)	24.5 dBi
+
 
 **RESULT:**
 
 Thus the polar pattern and the gain of a waveguide horn antenna and parabolicantenna was measured and plotted.
 
-Beamwidth of horn antenna :
+Beamwidth of horn antenna ≈ 22° and gain ≈ 15.0 dBi.
 
-Beamwidth of parabolic antenna:		
+Beamwidth of parabolic antenna  ≈ 8° and gain ≈ 24.5 dBi.	
 
 
 
